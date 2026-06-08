@@ -1,0 +1,8 @@
+APScheduler
+celery
+openai
+psycopg2-binary
+pyTelegramBotAPI
+redis
+sqlalchemy
+
